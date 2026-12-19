@@ -273,4 +273,4 @@ if(mode){$('q').value=query;draw()}mount3()
 document.addEventListener('keydown',e=>{if(mode||['INPUT','SELECT','BUTTON','SUMMARY'].includes(e.target.tagName))return;if(e.key==='ArrowRight'&&k<cases[c][5].length-1)step(k+1);if(e.key==='ArrowLeft'&&k)step(k-1);if(e.code==='Space'){e.preventDefault();play()}})
 let loc=location.hash.slice(1).split('-').map(Number)
 if(loc.length===5&&cases[loc[0]]?.[5][loc[1]]&&data[loc[3]]){[c,k,mode,sel]=loc;$('ver').selectedIndex=loc[4]===1?1:0}
-render()</script></html>
+render()</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "257ceb46de804cc5adb601614d3026e2"}'></script><!-- End Cloudflare Web Analytics --></html>
